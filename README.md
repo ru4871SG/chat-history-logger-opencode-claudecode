@@ -6,6 +6,32 @@ This plugin works with both **OpenCode** and **Claude Code**. Optionally, you ca
 
 ![Chat History Sync Example](mongodb-connection-sample.png)
 
+## Quick Installation (Recommended)
+
+Run one command in your project directory:
+
+```bash
+# Interactive — prompts you to choose OpenCode or Claude Code
+npx chat-history-logger-plugin-opencode-claudecode@latest
+
+# Or specify directly
+npx chat-history-logger-plugin-opencode-claudecode@latest --opencode
+npx chat-history-logger-plugin-opencode-claudecode@latest --claude
+```
+
+The installer handles everything: copies files, installs dependencies, configures hooks/plugins, and sets file permissions.
+
+To install for **both** runtimes, run the command twice — once with `--opencode` and once with `--claude`. They coexist without conflicts.
+
+**Uninstall:**
+
+```bash
+npx chat-history-logger-plugin-opencode-claudecode@latest --opencode --uninstall
+npx chat-history-logger-plugin-opencode-claudecode@latest --claude --uninstall
+```
+
+Run `npx chat-history-logger-plugin-opencode-claudecode@latest --help` for all options.
+
 **IMPORTANT:** I did not add one .md file in `chat_history` folder to `.gitignore` here, just so you will be able to see how it looks like when you want to store the chat history locally. But, if you want to use this plugin, you should add the entire files in the `chat_history` folder to your `.gitignore` so you won't accidentally commit your chat history to GitHub or Gitlab.
 
 **IMPORTANT 2:** For cloud sync, you must make sure there's only one provider there at a time (either MongoDB or Supabase). The command prompt attached to the slash commands will make sure of it, but you should always double-check. Also, once the AI assistant creates `chat-history-cloud-config.json`, it should automatically try to create `chat-history-cloud-enabled` file with "enabled" content. 
@@ -42,35 +68,7 @@ Hello! I'm doing great, thank you for asking. I'm available and ready to help yo
 ---
 ```
 
-## Installation
-
-### Quick Install (Recommended)
-
-Run one command in your project directory:
-
-```bash
-# Interactive — prompts you to choose OpenCode or Claude Code
-npx chat-history-logger-plugin-opencode-claudecode@latest
-
-# Or specify directly
-npx chat-history-logger-plugin-opencode-claudecode@latest --opencode
-npx chat-history-logger-plugin-opencode-claudecode@latest --claude
-```
-
-The installer handles everything: copies files, installs dependencies, configures hooks/plugins, and sets file permissions.
-
-To install for **both** runtimes, run the command twice — once with `--opencode` and once with `--claude`. They coexist without conflicts.
-
-**Uninstall:**
-
-```bash
-npx chat-history-logger-plugin-opencode-claudecode@latest --opencode --uninstall
-npx chat-history-logger-plugin-opencode-claudecode@latest --claude --uninstall
-```
-
-Run `npx chat-history-logger-plugin-opencode-claudecode@latest --help` for all options.
-
-### Manual Install
+## For Manual Installation
 
 If you prefer to set things up manually:
 
