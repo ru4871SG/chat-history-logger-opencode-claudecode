@@ -44,9 +44,39 @@ Hello! I'm doing great, thank you for asking. I'm available and ready to help yo
 
 ## Installation
 
-### For OpenCode
+### Quick Install (Recommended)
 
-1. You only need to copy the `.opencode` folder to your project root
+Run one command in your project directory:
+
+```bash
+# Interactive — prompts you to choose OpenCode or Claude Code
+npx chat-history-logger-plugin-opencode-claudecode@latest
+
+# Or specify directly
+npx chat-history-logger-plugin-opencode-claudecode@latest --opencode
+npx chat-history-logger-plugin-opencode-claudecode@latest --claude
+```
+
+The installer handles everything: copies files, installs dependencies, configures hooks/plugins, and sets file permissions.
+
+To install for **both** runtimes, run the command twice — once with `--opencode` and once with `--claude`. They coexist without conflicts.
+
+**Uninstall:**
+
+```bash
+npx chat-history-logger-plugin-opencode-claudecode@latest --opencode --uninstall
+npx chat-history-logger-plugin-opencode-claudecode@latest --claude --uninstall
+```
+
+Run `npx chat-history-logger-plugin-opencode-claudecode@latest --help` for all options.
+
+### Manual Install
+
+If you prefer to set things up manually:
+
+#### For OpenCode
+
+1. Copy the `.opencode` folder to your project root
 2. Create the enable flag: `touch .opencode/chat-history-enabled` if it's not there already
 
 The plugin should be configured in `.opencode/opencode.json`:
@@ -70,21 +100,25 @@ Create `.opencode/package.json` and make sure it has the plugin dependencies. As
 }
 ```
 
-### For Claude Code
+Then install dependencies:
 
-1. You only need to copy the `.claude` folder to your project root
+```bash
+cd .opencode && npm install
+```
+
+#### For Claude Code
+
+1. Copy the `.claude` folder to your project root
 2. Create the enable flag: `touch .claude/chat-history-enabled` if it's not there already
 
 The hook is configured in `.claude/settings.json` to run on:
 - `UserPromptSubmit` - Captures your prompts
 - `Stop` - Captures assistant responses when the turn completes
 
-
-### Install Python packages:
-For cloud sync, you must install the required Python packages from requirements.txt here:
+#### Install Python packages (for cloud sync):
 
 ```bash
-pip install -r requirements.txt 
+pip install pymongo supabase
 ```
 
 For further guide on cloud sync, check the Cloud Sync section below.

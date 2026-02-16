@@ -2,3 +2,5 @@ package-lock.json
 
 chat_history/*
 !chat_history/2026_02_10.md
+
+bin/*

@@ -1,0 +1,39 @@
+{
+  "name": "chat-history-logger-plugin-opencode-claudecode",
+  "version": "0.1.0",
+  "description": "Install chat history logger plugin for OpenCode or hook for Claude Code. Logs all conversations to Markdown files with optional MongoDB/Supabase cloud sync for cross-device access.",
+  "bin": {
+    "chat-history-logger-opencode-claudecode": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    ".opencode",
+    ".claude",
+    "requirements.txt"
+  ],
+  "keywords": [
+    "opencode",
+    "claude-code",
+    "chat-history",
+    "logging",
+    "markdown",
+    "mongodb",
+    "supabase",
+    "ai",
+    "plugin",
+    "hook"
+  ],
+  "author": "Ruddy Setiadi Gunawan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ru4871SG/chat-history-logger-opencode-claudecode.git"
+  },
+  "homepage": "https://github.com/ru4871SG/chat-history-logger-opencode-claudecode",
+  "bugs": {
+    "url": "https://github.com/ru4871SG/chat-history-logger-opencode-claudecode/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
